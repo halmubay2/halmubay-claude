@@ -14,6 +14,8 @@ Manage your own Linux, macOS and Windows servers by chatting with Claude. Ask wh
 
 A Halmubay account and the Halmubay agent on each server you want to manage. The free plan covers one server. Shared hosting (cPanel) and Cloudflare accounts can be connected without an agent. Setup guide: https://halmubay.com.tr/docs/claude
 
+In Claude Code, install it with `/plugin install halmubay --marketplace halmubay2/halmubay-claude`.
+
 ## Try asking
 
 - "Show the status of all my servers"
