@@ -1,0 +1,21 @@
+{
+  "name": "halmubay",
+  "owner": {
+    "name": "Halmubay",
+    "url": "https://halmubay.com.tr"
+  },
+  "metadata": {
+    "description": "Halmubay — Claude için sunucu yönetimi eklentisi / server management plugin for Claude",
+    "version": "3.4.0"
+  },
+  "plugins": [
+    {
+      "name": "halmubay",
+      "source": "./halmubay",
+      "description": "Linux, macOS ve Windows sunucularınızı Claude ile sohbet ederek yönetin: durum, günlükler, pm2, hizmetler, dosyalar, yedekler, DNS. Tek bağlantıdan çoklu sunucu; değişiklik yapan her adım onayınızı ister. / Manage your Linux, macOS and Windows servers by chatting with Claude: status, logs, pm2, services, files, backups, DNS. Many servers from one connection; every change asks for your approval.",
+      "version": "3.4.0",
+      "category": "devops",
+      "homepage": "https://halmubay.com.tr"
+    }
+  ]
+}

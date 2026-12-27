@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "halmubay": {
+      "type": "http",
+      "url": "https://halmubay.com.tr/mcp/claude"
+    }
+  }
+}
