@@ -29,7 +29,7 @@ Halmubay connector tools all start with `hm_`. They run on the user's own server
 
 ## 5. Shared hosting (cPanel)
 - Hosting accounts without an agent are managed with the `hm_cpanel_*` tools (list them with `hm_cpanel_hesaplar`; pass `hesap` when there are several).
-- Read first (`hm_cpanel_ozet`, `hm_cpanel_dns`, `hm_cpanel_eposta`, `hm_cpanel_dosya`, `hm_cpanel_veritabani`, `hm_cpanel_ssl`, `hm_cpanel_cron`), then change with the matching `_degistir` tool.
+- Read first (`hm_cpanel_ozet`, `hm_cpanel_dns`, `hm_cpanel_eposta`, `hm_cpanel_dosya`, `hm_cpanel_veritabani`, `hm_cpanel_ssl`, `hm_cpanel_cron`), then change with the matching `_degistir` tool where one exists. Cron jobs are read-only on this connection: explain the change and let the user make it in cPanel.
 - DNS changes and deletions return a confirmation code: show the action and the cPanel account name and wait for the user's yes before `hm_onayla`.
 - If a generated password is returned (new mailbox or database user), show it once and tell the user to store it; do not repeat it later.
 - If no cPanel account is connected, tell the user to add one in the dashboard (https://halmubay.com.tr/panel/cpanel) with a cPanel API token; never ask for their cPanel password.
