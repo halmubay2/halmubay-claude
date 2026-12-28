@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Halmubay — Claude için sunucu yönetimi eklentisi / server management plugin for Claude",
-    "version": "3.4.1"
+    "version": "3.4.2"
   },
   "plugins": [
     {
       "name": "halmubay",
       "source": "./halmubay",
       "description": "Manage your own Linux, macOS and Windows servers by chatting with Claude: status, logs, processes, services, files, backups and DNS. Changes ask for your approval. / Kendi sunucularınızı Claude ile konuşarak yönetin; değişiklikler onayınızı ister.",
-      "version": "3.4.1",
+      "version": "3.4.2",
       "category": "devops",
       "homepage": "https://halmubay.com.tr"
     }

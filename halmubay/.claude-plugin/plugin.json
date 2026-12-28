@@ -1,7 +1,7 @@
 {
   "name": "halmubay",
   "displayName": "Halmubay",
-  "version": "3.4.1",
+  "version": "3.4.2",
   "description": "Manage your own Linux, macOS and Windows servers by chatting with Claude: status, logs, processes, services, files, backups and DNS. Changes ask for your approval. / Kendi sunucularınızı Claude ile konuşarak yönetin; değişiklikler onayınızı ister.",
   "author": {
     "name": "Halmubay",
@@ -19,7 +19,7 @@
     "sunucu",
     "mcp"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://halmubay.com.tr/docs/claude",
   "supportUrl": "https://halmubay.com.tr/kunye",
   "privacyPolicyUrl": "https://halmubay.com.tr/yasal/gizlilik",
