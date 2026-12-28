@@ -25,7 +25,16 @@ In Claude Code, install it with `/plugin install halmubay --marketplace halmubay
 
 ## What it can change
 
-Reading tools run directly. Restarting a process, editing or deleting a file, or changing a DNS record are separate tools that Claude asks you to approve. Risky actions also need a one-time Halmubay confirmation code. Each server owner sets the allowed folders, commands and services in a file on that server, and anything outside it is refused.
+Reading tools run directly. These tools act in your name, and Claude asks you to approve them:
+
+- **Send:** a short e-mail to your own account address (`hm_eposta_gonder`) or a notification to the channels you turned on, Telegram or e-mail (`hm_bildirim`). They cannot write to anyone else.
+- **Delete:** move files and folders to the Halmubay recycle bin, delete a backup, remove a pm2 process from its list, clear pm2 logs.
+- **Write:** create, edit, overwrite, upload, move and copy files. Create a backup or restore one over a folder.
+- **Change access:** file permissions (chmod) and file owner (chown). Create a one-time code to add a new server to your account.
+- **Run:** start, stop, restart or reload pm2 processes and system services, and enable or disable services.
+- **Only if you connect these accounts:** add, change or delete Cloudflare DNS records. In cPanel, manage DNS, subdomains, e-mail accounts, files, databases, SSL and backups.
+
+It cannot make payments. Risky actions such as stop, restart, delete, chmod, chown and restore also need a one-time Halmubay confirmation code. Each server owner sets the allowed folders, commands and services in a file on that server, and anything outside it is refused.
 
 ## Where your data goes
 
@@ -54,7 +63,16 @@ Bir Halmubay hesabı ve yöneteceğiniz her sunucuda Halmubay ajanı. Ücretsiz 
 
 ## Neyi değiştirebilir?
 
-Okuma araçları doğrudan çalışır. Yeniden başlatma, dosya düzenleme, silme ve DNS değişikliği için Claude onayınızı ister. Riskli işlemlerde ayrıca tek kullanımlık Halmubay onay kodu gerekir. İzin verilen klasörleri, komutları ve hizmetleri sunucu sahibi belirler; bunların dışı reddedilir.
+Okuma araçları doğrudan çalışır. Şu araçlar sizin adınıza işlem yapar ve Claude onayınızı ister:
+
+- **Gönderir:** yalnızca kendi hesap adresinize kısa e-posta ya da açtığınız kanallara (Telegram, e-posta) bildirim. Başka kimseye yazamaz.
+- **Siler:** dosya ve klasörü Halmubay çöp kutusuna taşır, yedek siler, pm2 sürecini listeden kaldırır, pm2 günlüklerini temizler.
+- **Yazar:** dosya oluşturur, düzenler, üzerine yazar, yükler, taşır, kopyalar. Yedek alır ya da bir klasöre geri yükler.
+- **Erişimi değiştirir:** dosya izni (chmod) ve sahibi (chown). Hesabınıza yeni sunucu eklemek için tek kullanımlık kod üretir.
+- **Çalıştırır:** pm2 süreçlerini ve sistem hizmetlerini başlatır, durdurur, yeniden başlatır; hizmetleri açılışta etkinleştirir ya da kapatır.
+- **Yalnızca bu hesapları bağlarsanız:** Cloudflare DNS kaydı ekler, değiştirir, siler. cPanel'de DNS, alt alan adı, e-posta hesabı, dosya, veritabanı, SSL ve yedekleri yönetir.
+
+Ödeme yapamaz. Durdurma, yeniden başlatma, silme, chmod, chown ve geri yükleme gibi riskli işlemlerde ayrıca tek kullanımlık Halmubay onay kodu gerekir. İzin verilen klasörleri, komutları ve hizmetleri sunucu sahibi belirler; bunların dışı reddedilir.
 
 ## Verileriniz nereye gider?
 
